@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c5148"><meta name="description" content="Kur’an-ı Kerim'i ayet ayet oku, dinle ve ezber yolculuğunu takip et.">
+<title>Kuran Edu</title>
+<link rel="icon" type="image/webp" href="attila-logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#home" aria-label="Ana sayfa"><img class="brand-symbol" src="attila-logo.webp" alt="Attila logosu" width="52" height="52"><span class="brand-name">Kuran<br><strong>Edu</strong></span></a>
+  <nav aria-label="Ana menü">
+    <button class="nav current" data-view="home"><span>⌂</span><span data-i="home">Ana sayfa</span></button>
+    <button class="nav" data-view="reader"><span>▤</span><span data-i="reader">Oku & dinle</span></button>
+    <button class="nav" data-view="progress"><span>◔</span><span data-i="progress">İlerlemem</span></button>
+    <button class="nav" data-view="plan"><span>▦</span><span data-i="plan">Ezber planı</span></button>
+    <button class="nav" data-view="settings"><span>⚙</span><span data-i="settings">Ayarlar</span></button>
+  </nav>
+  <div class="sidebar-bottom"><div class="mini-progress"><span data-i="overall">Genel ilerleme</span><b id="sidePercent">0%</b><div class="track"><div id="sideBar"></div></div><small id="sideCount">0 / 6.236</small></div><button class="nav" data-view="help"><span>?</span><span data-i="help">Nasıl kullanılır?</span></button></div>
+</aside>
+<main>
+<header class="topbar"><div class="top-title"><img class="mobile-logo" src="attila-logo.webp" alt="Attila logosu" width="38" height="38"><span id="sectionTitle">Ana sayfa</span></div><div class="header-actions"><button class="language" id="langBtn" aria-label="Change language">EN</button><button class="icon-button" id="openSettings" aria-label="Ayarlar">⚙</button></div></header>
+<div class="content" id="mainContent" aria-live="polite"><div class="loading"><div class="spinner"></div><span>Kur’an metni yükleniyor…</span></div></div>
+<footer><span>Kuran Edu</span><button class="text-btn" data-view="sources" data-i="sources">Kaynaklar ve bilgiler</button></footer>
+</main>
+</div>
+<nav class="mobile-nav" aria-label="Mobil menü"><button class="current" data-view="home"><span>⌂</span><small data-i="home">Ana sayfa</small></button><button data-view="reader"><span>▤</span><small data-i="reader">Oku & dinle</small></button><button data-view="progress"><span>◔</span><small data-i="progress">İlerlemem</small></button><button data-view="plan"><span>▦</span><small data-i="plan">Ezber planı</small></button><button data-view="settings"><span>⚙</span><small data-i="settings">Ayarlar</small></button></nav>
+<dialog id="pageDialog"><form id="pageForm"><div class="dialog-head"><h2 data-i="choosePage">Sayfa seç</h2><button type="button" class="icon-button" id="closePage" aria-label="Kapat">×</button></div><label for="pageInput" data-i="pageNumber">Sayfa numarası (1–604)</label><input type="number" id="pageInput" min="1" max="604" required><label for="verseInput" data-i="startVerse">Başlangıç ayeti</label><select id="verseInput"></select><p id="pageHint" class="muted"></p><div class="dialog-actions"><button type="button" class="secondary" id="cancelPage" data-i="cancel">Vazgeç</button><button type="submit" class="primary" data-i="go">Git</button></div></form></dialog>
+<audio id="audio" preload="none"></audio>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body></html>

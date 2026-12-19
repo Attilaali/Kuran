@@ -1,0 +1,12 @@
+Quran source: Al Quran Cloud, Uthmani edition
+https://api.alquran.cloud/v1/quran/quran-uthmani
+All 6,236 ayah text strings are preserved exactly as returned, with page metadata grouped into 604 pages.
+Tanzil Quran Text
+Copyright (C) 2007-2021 Tanzil Project
+Creative Commons Attribution 3.0
+Verbatim distribution permitted; changing the text is not allowed.
+Source: https://tanzil.net/
+License: https://tanzil.net/docs/Text_License
+Updates: https://tanzil.net/updates/
+Audio is streamed via Al Quran Cloud / Islamic Network:
+https://alquran.cloud/cdn
